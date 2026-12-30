@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+mcts_project/results_quick/
+mcts_project/_smoke_results/

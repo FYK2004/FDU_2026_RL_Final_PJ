@@ -1,0 +1,65 @@
+{
+  "mode": "full",
+  "out_dir": "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results",
+  "timings_seconds": {
+    "ablation": 182.14408259999982,
+    "tournament": 200.21250080000027,
+    "scaling": 129.59799910000038,
+    "root_analysis": 7.218075799999497,
+    "outputs": 1.1417708999997558,
+    "total": 520.3145163999998
+  },
+  "selected_epsilon": 0.3,
+  "figures": [
+    "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\figures\\fig1_main_tournament.png",
+    "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\figures\\fig2_budget_scaling.png",
+    "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\figures\\fig4_ttt_minimax.png",
+    "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\figures\\fig3_parameter_ablation.png",
+    "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\figures\\fig5_root_visits.png"
+  ],
+  "tables": "D:\\Study\\4_1\\强化学习\\Final_PJ\\mcts_project\\results\\tables.md",
+  "headline": {
+    "ttt_uct_vs_minimax_800": {
+      "wins": 0,
+      "draws": 50,
+      "losses": 0,
+      "score_rate": 0.5,
+      "ms_per_move": 9.164868444309427
+    },
+    "ttt_eg_default_vs_minimax_800": {
+      "wins": 0,
+      "draws": 44,
+      "losses": 6,
+      "score_rate": 0.44,
+      "ms_per_move": 8.059220642205611
+    },
+    "c4_uct_vs_greedy_1000": {
+      "wins": 54,
+      "draws": 1,
+      "losses": 5,
+      "score_rate": 0.9083333333333333,
+      "ms_per_move": 43.45312850164606
+    },
+    "c4_eg_default_vs_greedy_1000": {
+      "wins": 40,
+      "draws": 0,
+      "losses": 20,
+      "score_rate": 0.6666666666666666,
+      "ms_per_move": 41.75591634981135
+    },
+    "c4_eg_tuned_vs_greedy_1000": {
+      "wins": 40,
+      "draws": 3,
+      "losses": 17,
+      "score_rate": 0.6916666666666667,
+      "ms_per_move": 41.06463055161092
+    },
+    "c4_uct_vs_eg_tuned_1000": {
+      "wins": 25,
+      "draws": 3,
+      "losses": 12,
+      "score_rate": 0.6625,
+      "ms_per_move": 44.451629347855395
+    }
+  }
+}
